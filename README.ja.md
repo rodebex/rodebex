@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://rodebex.com/">
+    <img src="https://rodebex.com/images/rodebex-logo.webp" width="800" alt="RODEBEX">
+  </a>
+</p>
+
 # RODEBEX
 
 **Less Computation. More Intelligence.**
